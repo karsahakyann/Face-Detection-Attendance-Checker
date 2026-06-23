@@ -1,0 +1,17 @@
+flask
+sqlalchemy
+pymysql
+openpyxl
+pandas
+numpy
+scipy
+scikit-learn
+torch
+torchvision
+facenet-pytorch
+opencv-python
+pillow
+mtcnn
+dlib==19.24.6
+ultralytics
+tqdm

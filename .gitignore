@@ -1,0 +1,13 @@
+venv/
+venv-face/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+~$*
+
+Dataset/
+rec_dataset/
+API/static/uploads/
+output_*/
+detected_faces/
